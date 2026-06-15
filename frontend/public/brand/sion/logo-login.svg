@@ -1,0 +1,14 @@
+<svg viewBox="0 0 300 72" role="img" xmlns="http://www.w3.org/2000/svg" aria-label="SION  Soluciones Informáticas Organizacionales">
+  <title>SION  Soluciones Informáticas Organizacionales</title>
+  <g transform="translate(40, 36)">
+    <polygon points="0,-26 20,-13 0,0 -20,-13" fill="#2a6aad"/>
+    <polygon points="-20,-13 0,0 0,26 -20,13" fill="#1a3a5c"/>
+    <polygon points="20,-13 0,0 0,26 20,13" fill="#3a82cc"/>
+    <polygon points="0,-26 20,-13 0,0 -20,-13" fill="none" stroke="#7ab8e8" stroke-width="0.5" opacity="0.5"/>
+    <circle cx="0" cy="0" r="1.5" fill="#4a85c8" opacity="0.8"/>
+  </g>
+  <line x1="68" y1="14" x2="68" y2="58" stroke="#c0cdd8" stroke-width="0.8"/>
+  <text x="80" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" fill="#1a3a5c">SION</text>
+  <line x1="80" y1="50" x2="292" y2="50" stroke="#4a7aaa" stroke-width="0.8"/>
+  <text x="80" y="62" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="0.4" fill="#5a7a96">SOLUCIONES INFORMÁTICAS ORGANIZACIONALES</text>
+</svg>

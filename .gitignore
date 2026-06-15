@@ -1,0 +1,43 @@
+# Dependencias
+node_modules/
+package-lock.json
+
+# Variables de entorno
+.env
+
+# Certificados (sensible)
+backend/cert/*.p12
+backend/cert/*.pfx
+backend/cert/*.pem
+backend/cert/*.key
+
+# Datos de clientes (certificados, XML, etc.)
+backend/data/
+
+# Logs
+backend/logs/*.xml
+backend/logs/*.zip
+backend/logs/*.json
+
+# Archivos firmados para comparación
+backend/firmados/*.xml
+!backend/firmados/README.md
+
+# Archivos validados de referencia (pueden contener info sensible)
+backend/validados_dian/*.xml
+!backend/validados_dian/README.md
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales
+*.tmp
+*.temp

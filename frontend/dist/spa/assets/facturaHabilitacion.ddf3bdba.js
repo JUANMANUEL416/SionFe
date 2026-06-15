@@ -1,0 +1,1 @@
+import{api as i}from"./axios.b1b52a27.js";async function e(a="01"){const{data:t}=await i.get("/empresa/facturas/habilitacion",{params:{tipo_documento:a}});return t}function n(a,t){a.notify({type:"negative",message:t||"No est\xE1 habilitado para generar facturas.",icon:"block",timeout:8e3,multiLine:!0})}export{e as c,n};

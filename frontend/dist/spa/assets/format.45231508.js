@@ -1,0 +1,1 @@
+function m(e,n="COP",t){const r=t!=null?t:n==="COP"?0:2;return new Intl.NumberFormat("es-CO",{style:"currency",currency:n,minimumFractionDigits:r,maximumFractionDigits:r}).format(e||0)}function a(e){return e?new Date(e).toLocaleString("es-CO"):""}export{a,m as f};

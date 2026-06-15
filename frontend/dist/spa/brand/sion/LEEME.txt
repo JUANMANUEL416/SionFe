@@ -1,0 +1,23 @@
+Logo de SION — Sistemas Informáticos Organizacionales
+======================================================
+
+Coloque aquí el archivo del logo de la empresa.
+
+Ruta:
+  frontend/public/brand/sion/
+
+Nombre recomendado:
+  logo.png
+
+Formatos aceptados:
+  .png  (recomendado, fondo transparente)
+  .jpg / .jpeg
+  .webp
+  .svg
+
+Tamaño sugerido:
+  - Login y barra superior: 200–400 px de ancho
+  - Versión cuadrada (icono): logo-icon.png (opcional)
+
+Cuando tenga el archivo listo, compártalo en el chat o indíqueme el nombre exacto
+para integrarlo en el login y la barra de navegación de la aplicación.

@@ -1,0 +1,1 @@
+import{api as o}from"./axios.b1b52a27.js";async function r(){try{const{data:e}=await o.get("/empresa/logo",{responseType:"blob"});return URL.createObjectURL(e)}catch{return null}}function a(e){e&&URL.revokeObjectURL(e)}export{r as f,a as r};
